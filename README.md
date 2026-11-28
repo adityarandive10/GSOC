@@ -1,1 +1,1 @@
-GSOC means google summer of code
+GSOC means google summer of code.
